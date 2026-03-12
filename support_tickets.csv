@@ -1,0 +1,11 @@
+ticket,category,priority
+Internet not working,Technical,High
+Unable to login account,Account,Medium
+Payment failed during checkout,Billing,High
+Website loading very slow,Technical,Low
+Password reset not working,Account,Medium
+Refund not received,Billing,High
+App keeps crashing,Technical,High
+Need help updating profile,Account,Low
+Charged twice for order,Billing,High
+Network connection problem,Technical,Medium
